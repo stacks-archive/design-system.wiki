@@ -19,20 +19,20 @@
 [17. Navs](/)  
 [18. Pagination](/)  
 [19. Jumbotron](/)  
-[20. Form states and alerts](/)  
-[21. Cards](/)  
-[22. Tooltips](/)  
-[23. Popovers](/)  
-[24. Tags](/)  
-[25. Modals](/)  
-[26. Alerts](/)  
-[27. Progress bars](/)  
-[28. List group](/)  
-[29. Image thumbnails](/)  
-[30. Figures](/)  
-[31. Breadcrumbs](/)  
-[32. Media objects](/)  
-[33. Carousel](/)  
-[34. Close](/)  
-[35. Code](/)  
-[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars) - v3.0.0
+20. Form states and alerts  
+21. Cards  
+22. Tooltips  
+23. Popovers  
+24. Tags  
+25. Modals  
+26. Alerts  
+27. Progress bars  
+28. List group  
+29. Image thumbnails  
+30. Figures  
+31. Breadcrumbs  
+32. Media objects  
+33. Carousel  
+34. Close  
+35. Code  
+36. [Status bars](https://github.com/blockstack/design-system/wiki/Status-bars)
