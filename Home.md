@@ -45,4 +45,3 @@ The ultimate goal of the Blockstack Design System is to create a beautiful, clea
 Highlights
 - Innovative design output
 - Build the most light weight system as possible to allow team members to get started quickly
-- 
