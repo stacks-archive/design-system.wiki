@@ -1,5 +1,5 @@
 ```
-Status: Needs updating!
+https://img.shields.io/badge/status-update%20required!-D0021B.svg
 ```
 ```
 Status Bar Documentation v3
