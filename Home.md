@@ -27,7 +27,6 @@
 
 - [Status](#status)
 - [Goals](#goals)
-- [Components](#Components)
 - [Timeline](#timeline)
 - [Bugs and feature requests](#bugs-and-feature-requests)
 - [Documentation](#documentation)
