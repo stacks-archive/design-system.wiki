@@ -1,9 +1,11 @@
-```
 https://img.shields.io/badge/status-update%20required!-D0021B.svg
-```
-```
+
 Status Bar Documentation v3
-```
+
+
+***
+
+
 ### Version Highlights
 - New layout feels more app-like
 - Needed to incorporate more content
