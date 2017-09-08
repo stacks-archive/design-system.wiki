@@ -4,7 +4,7 @@
 From GitHub issue [#490: Status Bar Documentation v3](https://github.com/blockstack/blockstack-browser/issues/490)
 
 
-### Version Highlights - [From GitHub issue #490](https://github.com/blockstack/blockstack-browser/issues/490)
+#### Version Highlights - [From GitHub issue #490](https://github.com/blockstack/blockstack-browser/issues/490)
 - New layout feels more app-like
 - Needed to incorporate more content
   - Progress bar
