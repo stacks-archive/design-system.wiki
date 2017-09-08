@@ -1,13 +1,5 @@
 [![Status](https://img.shields.io/badge/status-update%20required!%20(Sep%208,%202017)-D0021B.svg)](/)
-
-
-
-
-Status Bar Documentation v3
-
-
-***
-
+[![Version](https://img.shields.io/badge/version-v3.0.0-4A90E2.svg)](/)
 
 ### Version Highlights
 - New layout feels more app-like
@@ -15,6 +7,11 @@ Status Bar Documentation v3
   - Progress bar
   - Wallet balance
   - Default profile image
+
+
+
+***
+
 
 
 ## Status Bar
