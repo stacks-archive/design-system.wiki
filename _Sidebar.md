@@ -33,5 +33,5 @@
 32. Media objects
 33. Carousel
 34. Close
-35. Code  
-[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars)
+[35. Code]  
+[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars)  
