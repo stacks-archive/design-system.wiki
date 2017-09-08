@@ -1,4 +1,4 @@
-[![Status](https://img.shields.io/badge/status-update%20required!%20(Sep%208,%202017)-D0021B.svg)](https://github.com/blockstack/blockstack-browser/issues/738)
+[![Status](https://img.shields.io/badge/status-update%20required!-D0021B.svg)](https://github.com/blockstack/blockstack-browser/issues/738)
 [![Version](https://img.shields.io/badge/version-v3.0.0-4A90E2.svg)]()
 
 From GitHub issue [#490: Status Bar Documentation v3](https://github.com/blockstack/blockstack-browser/issues/490)
