@@ -1,9 +1,6 @@
 [![Status](https://img.shields.io/badge/status-update%20required!-D0021B.svg)](https://github.com/blockstack/blockstack-browser/issues/738)
 [![Version](https://img.shields.io/badge/version-v3.0.0-4A90E2.svg)]()
 
-From GitHub issue [#490: Status Bar Documentation v3](https://github.com/blockstack/blockstack-browser/issues/490)
-
-
 #### Version Highlights - [From GitHub issue #490](https://github.com/blockstack/blockstack-browser/issues/490)
 - New layout feels more app-like
 - Needed to incorporate more content
