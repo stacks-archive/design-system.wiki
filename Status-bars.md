@@ -2,6 +2,7 @@
 [![Version](https://img.shields.io/badge/version-v3.0.0-4A90E2.svg)](https://github.com/blockstack/design-system/wiki/Status-bars)
 
 ### Version Highlights
+- GitHub issue [#490: Status Bar Documentation v3](https://github.com/blockstack/blockstack-browser/issues/490)
 - New layout feels more app-like
 - Needed to incorporate more content
   - Progress bar
