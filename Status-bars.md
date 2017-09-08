@@ -1,4 +1,4 @@
-[![Status](https://img.shields.io/badge/status-update%20required!-D0021B.svg)](/)
+[![Status](https://img.shields.io/badge/status-update%20required!%20(Sep%208,%202017)-D0021B.svg)](/)
 
 
 
