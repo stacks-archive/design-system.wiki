@@ -1,24 +1,24 @@
 **[Home](https://github.com/blockstack/design-system/wiki)**  
  
-[ 1. Colors](/)  
-[ 2. Options](/)  
-[ 3. Spacing ](/)  
-[ 4. Body](/)  
-[ 5. Links](/)  
-[ 6. Grid breakpoints](/)  
-[ 7. Grid containers](/)  
-[ 8. Grid columns](/)  
-[ 9. Fonts](/)  
-[10. Components](/)  
-[11. Tables](/)  
-[12. Buttons](/)  
-[13. Forms](/)  
-[14. Dropdowns](/)  
-[15. Z-index master list](/)  
-[16. Navbar](/)  
-[17. Navs](/)  
-[18. Pagination](/)  
-[19. Jumbotron](/)  
+ 1. Colors  
+ 2. Options  
+ 3. Spacing   
+ 4. Body  
+ 5. Links  
+ 6. Grid breakpoints  
+ 7. Grid containers  
+ 8. Grid columns  
+ 9. Fonts  
+10. Components  
+11. Tables  
+12. Buttons  
+13. Forms  
+14. Dropdowns  
+15. Z-index master list  
+16. Navbar  
+17. Navs  
+18. Pagination  
+19. Jumbotron    
 20. Form states and alerts  
 21. Cards  
 22. Tooltips  
