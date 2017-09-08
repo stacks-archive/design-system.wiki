@@ -1,5 +1,7 @@
 **[Home](https://github.com/blockstack/design-system/wiki)**
 
+**[Status]()**  
+**[Timeline]()**  
 **[Products]()**  
 **[Components]()**  
  1. Colors  
