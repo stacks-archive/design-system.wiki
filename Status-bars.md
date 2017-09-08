@@ -1,4 +1,7 @@
 ```
+Status: Needs updating!
+```
+```
 Status Bar Documentation v3
 ```
 ### Version Highlights
