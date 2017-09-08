@@ -35,4 +35,4 @@
 [33. Carousel](/)  
 [34. Close](/)  
 [35. Code](/)  
-[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars) version-v3.0.0 
+[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars) (v3.0.0)
