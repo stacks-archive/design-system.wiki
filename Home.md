@@ -5,7 +5,7 @@
     <img src="https://media.githubusercontent.com/media/blockstack/designs/master/logo/RGB/bug/blockstack-bug-rounded-256x256.png" width=72 height=72>
   </a>
 
-  <h3 align="center">Blockstack Design System / Documentation</h3>
+  <h3 align="center">Blockstack Design System —› Documentation</h3>
 
   <p align="center">
     Simple front-end framework for fast application development.
