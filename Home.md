@@ -17,7 +17,7 @@
     &middot;
     <a href="https://blockstack.org/careers">Job Board</a>
     &middot;
-    <a href="https://github.com/blockstack/design-system">Design System Home</a>
+    <a href="https://github.com/blockstack/design-system">Code</a>
   </p>
 </p>
 
