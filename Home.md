@@ -36,7 +36,7 @@
 
 ## Status
 
-[![Status](https://img.shields.io/badge/status-v0.0.1--pre--alpha-E91E63.svg)](/)
+[![Status](https://img.shields.io/badge/status-v0.0.1--pre--alpha-E91E63.svg)]()
 
 ## Goals
 
