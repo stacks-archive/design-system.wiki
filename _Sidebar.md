@@ -35,4 +35,4 @@
 [33. Carousel](/)  
 [34. Close](/)  
 [35. Code](/)  
-[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars)  
+[36. Status bars](https://github.com/blockstack/design-system/wiki/Status-bars) [![Version](https://img.shields.io/badge/version-v3.0.0-4A90E2.svg)](https://github.com/blockstack/design-system/wiki/Status-bars) 
